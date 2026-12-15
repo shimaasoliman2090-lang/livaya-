@@ -1,1 +1,27 @@
-
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LIVAYA</title>
+<meta name="theme-color" content="#eceadf">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash"><img src="icons/icon-192.png" alt=""><h1>LIVAYA</h1><p>حياة متوازنة، عناية كل يوم</p></div>
+<main id="app"></main>
+<nav id="nav">
+<button data-a="tab" data-t="home">🏡<span>الرئيسية</span></button>
+<button data-a="tab" data-t="meals">🥗<span>التغذية</span></button>
+<button data-a="tab" data-t="care">🌸<span>العناية</span></button>
+<button data-a="tab" data-t="stats">📈<span>التقدم</span></button>
+<button data-a="tab" data-t="more">⚙️<span>المزيد</span></button>
+</nav>
+<div id="sheet"></div><div id="dlg"></div><div id="toast"></div>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
